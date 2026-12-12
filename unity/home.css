@@ -439,3 +439,7 @@ body.menu-open { overflow: hidden; }
   .hero-tab-line i { animation: none !important; }
   .process-panel::before { display: none; }
 }
+
+/* ---------- Чистый HTML: бывшие inline-стили ---------- */
+.ym-px { position: absolute; left: -9999px; }
+.mq-40 { animation-duration: 40s; } .mq-48 { animation-duration: 48s; } .mq-55 { animation-duration: 55s; } .mq-62 { animation-duration: 62s; }
